@@ -1,5 +1,5 @@
-Battery
--
+# Battery
+
 
 ## blyt/BatteryConsole.bflyt
 
@@ -32,8 +32,8 @@ Battery
 
 
 
-Time-HUD
--
+# Time-HUD
+
 
 ## blyt/GTNumL.bflyt
 
@@ -55,8 +55,8 @@ Time-HUD
 
 
 
-Connection Icon
--
+# Connection Icons
+
 
 ## blyt/HudSignal.bflyt
 
@@ -72,8 +72,8 @@ Connection Icon
 
 
 
-*Game Icon Text:*
--
+# *Game Icon Text:*
+
 
 ## blyt/RdtBalloon.bflyt
 
@@ -90,8 +90,7 @@ Connection Icon
 
 
 
-*User Suspend text* 
--
+# *User Suspend text* 
 
 eg (playericon) (playing)
 
@@ -114,8 +113,8 @@ eg (playericon) (playing)
 
 
 
-System Icons:
--
+# System Icons:
+
 
 ## blyt/RdtBtnCtrl.bflyt
 
